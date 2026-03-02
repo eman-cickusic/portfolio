@@ -1,0 +1,37 @@
+Testing                                                                                                                                        - Unit tests — Vitest (npm test), files in __tests__/
+  - E2E tests — Playwright (npm run test:e2e), 5 browser projects (Desktop Chrome/Firefox/Safari, Mobile Chrome, Mobile Safari)                
+  - Coverage — npm run test:coverage
+
+  Linting & Type Checking
+  - ESLint — npm run lint (includes security plugin)
+  - TypeScript — strict mode, checked during npm run build
+
+  CI/CD (GitHub Actions)
+  - Security audit — npm audit --audit-level=high (fails on high/critical vulns)
+  - Build + Lint — runs on push/PR to main
+  - CodeQL — advanced static analysis (.github/workflows/codeql.yml)
+  - Security scanning — secrets, SAST, dependencies, SBOM (.github/workflows/security.yml)
+
+  Git Hooks (Husky)
+  - Pre-push — runs unit tests automatically
+
+  Security
+  - CSP headers, CSRF protection, rate limiting, Zod input validation
+
+  Deployment
+  - Vercel (auto-deploys on push)
+
+  Bundle Analysis
+  - npm run analyze — visual treemap of bundle size
+
+  ---
+  For your portfolio/services site, the essentials you'd want are:
+
+  1. Linting (ESLint) — catch issues early
+  2. Type checking (TypeScript strict) — caught via build
+  3. A CI pipeline — at minimum: lint + build on every push
+  4. E2E tests — if you have forms or interactive elements
+  5. Security headers — CSP, especially if you accept any user input
+
+  Unit tests and CodeQL are nice-to-haves for a portfolio site. The must-haves are linting, type checking, and a working CI pipeline that gates
+   your deploys.
