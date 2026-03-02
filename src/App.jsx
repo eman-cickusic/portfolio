@@ -1,22 +1,19 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { 
-  ArrowRight, 
-  Layers, 
-  Monitor, 
-  CheckCircle2, 
-  Activity, 
-  ChevronRight, 
-  Mail, 
+import {
+  ArrowRight,
+  Layers,
+  Monitor,
+  CheckCircle2,
+  Activity,
+  Mail,
   ExternalLink,
   Shield,
   Zap,
   MousePointer2,
   X,
   Send,
-  Linkedin,
-  Instagram,
   Lock,
   Scale
 } from 'lucide-react';
